@@ -1,5 +1,4 @@
 ## Goals / Ziele
-***
 ( _german below_ )
 
 We try to achieve a community-based documentation how to get started and how to use the board.
